@@ -17,14 +17,33 @@ Every wrong guess costs you 1 health point. Guess correctly to defeat the zombie
 - How To Play section
 - Console-based gameplay
 
-## 🕹️ How to Play
+## 🎮 How To Play
 
-1. Start the game.
-2. Guess the zombie's secret number.
-3. Every wrong guess costs 1 health point.
-4. Defeat the zombie to reach the next level.
-5. You get 2 health points after defeating a zombie.
-6. If your health reaches 0, it's Game Over!
+Welcome to **Zombie Guess!** Your mission is to survive and defeat as many zombies as possible.
+
+### 🧟 Game Rules
+
+1. You start with **5 Health Points**.
+2. Each zombie chooses a random secret number.
+3. Guess the correct number to defeat the zombie.
+4. Every wrong guess costs you **1 Health Point**.
+5. Every wrong guess also costs you **20 Score Points**.
+6. Defeating a zombie gives you **100 Score Points**.
+7. After defeating a zombie, you gain **2 Health Points**.
+8. Each new level increases the number range by 10.
+9. The game ends when your health reaches 0.
+
+### 🏆 High Score System
+
+- Your best score is saved during the current game session.
+- You can check your record from the main menu.
+- Try to beat your previous High Score!
+
+### 🎯 Your Goal
+
+Survive as long as possible, defeat zombies, reach higher levels, and get the highest score!
+
+**Good luck, Survivor! 🩸**
 
 ## 🛠️ Requirements
 
